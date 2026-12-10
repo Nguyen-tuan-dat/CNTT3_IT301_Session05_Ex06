@@ -11,7 +11,7 @@ Sau ba lần `append`, trạng thái của mảng là:
 Mã lỗi chạy vòng `for j in range(1, 3)`, tức `j = 1`, rồi `j = 2`. Vòng lặp đi từ đầu về cuối nên ghi đè phần tử chưa được dịch.
 
 | Vòng (j) | Lệnh gán | _data sau vòng |
-|---:|---:|---:|
+|---:|---|---|
 | Ban đầu | — | `["Đón khách", "Bến Thành", "Sân bay", None]` |
 | 1 | `_data[2] = _data[1]` | `["Đón khách", "Bến Thành", "Bến Thành", None]` |
 | 2 | `_data[3] = _data[2]` | `["Đón khách", "Bến Thành", "Bến Thành", "Bến Thành"]` |
